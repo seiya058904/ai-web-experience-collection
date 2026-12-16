@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme-cover.svg" width="100%" alt="WEB EXPERIENCE COLLECTION — illustrated project cover" />
+  <a href="https://seiya058904.github.io/ai-web-experience-collection/"><img src="docs/readme-cover.svg" width="100%" alt="AI Web Experience Collection — Fifty-five browser windows unfold as a single moving sculpture." /></a>
 </p>
 
 <h1 align="center">✦ AI Web Experience Collection</h1>
